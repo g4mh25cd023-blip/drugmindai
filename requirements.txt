@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas
+numpy
+requests
+scikit-learn
+rdkit
+plotly
+reportlab
+joblib
